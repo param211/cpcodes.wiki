@@ -1,4 +1,7 @@
 # nginx checker
+
+**Status**: working
+
 **PR**: [#516](https://github.com/intel/cve-bin-tool/pull/516)
 
 **VPkg** : `nginx, nginx`
